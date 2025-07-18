@@ -4,7 +4,7 @@ emoji: 🧠
 colorFrom: blue
 colorTo: purple
 sdk: streamlit
-app_file: app.py
+app_file: main_app.py
 pinned: true
 license: mit
 short_description: Gamified Word Tool.
